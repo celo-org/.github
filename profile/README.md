@@ -29,7 +29,7 @@ If you discover a security vulnerability, please follow our [Security Policy](ht
 Join the conversation and connect with the Celo community:
 
 - [Forum](https://forum.celo.org)
-- [Discord](https://discord.com/invite/celo)
+- [Discord](https://chat.celo.org)
 - [X (Twitter)](https://twitter.com/Celo)
 
 ---
